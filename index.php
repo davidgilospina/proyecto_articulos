@@ -16,7 +16,7 @@
 
 <body>
     <section class="encabezado">
-        <h1>Sistema de articulos</h1>
+        <h1>Sistema de artículos</h1>
         <p>Bienvenido al sistema de gestión de artículos</p>
         <p>Administra, consulta y controla tus artículos de manera fácil y organizada</p>
         
