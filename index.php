@@ -16,7 +16,7 @@
 
 <body>
     <section class="encabezado">
-        <h1>Administración de inventario</h1>
+        <h1>Administración de inventario - Módulo de edición</h1>
         <p>Bienvenido al sistema de gestión de artículos</p>
         <p>Administra, consulta y controla tus artículos de manera fácil y organizada</p>
 
