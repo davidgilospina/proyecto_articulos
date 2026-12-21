@@ -16,10 +16,10 @@
 
 <body>
     <section class="encabezado">
-        <h1>Sistema de artículos</h1>
+        <h1>Administración de inventario</h1>
         <p>Bienvenido al sistema de gestión de artículos</p>
         <p>Administra, consulta y controla tus artículos de manera fácil y organizada</p>
-        
+
         <nav aria-label="Menu principal">
 
             <a href="inicio.php">inicio</a>
