@@ -16,7 +16,7 @@
 
 <body>
     <section class="encabezado">
-        <h1>Mi primer proyecto conectado a GitHub - Actualizado desde GitHub</h1>
+        <h1>Inventario - Versión del computador</h1>
         <p>Bienvenido al sistema de gestión de artículos</p>
         <p>Administra, consulta y controla tus artículos de manera fácil y organizada</p>
 
