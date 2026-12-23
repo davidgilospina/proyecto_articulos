@@ -17,9 +17,7 @@
 <body>
     <section class="encabezado">
 
-        <h1>Inventario - Versión del computador</h1>
-
-        <h1>Inventario - Versión de la copia clonada</h1>
+        <h1>Inventario - Módulo de consulta de artículos</h1>
 
         <p>Bienvenido al sistema de gestión de artículos</p>
         <p>Administra, consulta y controla tus artículos de manera fácil y organizada</p>
